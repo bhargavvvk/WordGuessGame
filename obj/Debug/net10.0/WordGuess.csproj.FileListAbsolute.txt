@@ -1,0 +1,14 @@
+/Users/bhargavkokkula/Documents/WordGuess/bin/Debug/net10.0/WordGuess
+/Users/bhargavkokkula/Documents/WordGuess/bin/Debug/net10.0/WordGuess.deps.json
+/Users/bhargavkokkula/Documents/WordGuess/bin/Debug/net10.0/WordGuess.runtimeconfig.json
+/Users/bhargavkokkula/Documents/WordGuess/bin/Debug/net10.0/WordGuess.dll
+/Users/bhargavkokkula/Documents/WordGuess/bin/Debug/net10.0/WordGuess.pdb
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.AssemblyInfoInputs.cache
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.AssemblyInfo.cs
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.csproj.CoreCompileInputs.cache
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.dll
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/refint/WordGuess.dll
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.pdb
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/WordGuess.genruntimeconfig.cache
+/Users/bhargavkokkula/Documents/WordGuess/obj/Debug/net10.0/ref/WordGuess.dll
